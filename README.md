@@ -2,6 +2,12 @@
 
 Developer • Rust enjoyer • Anime fan
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=8B5CF6&vCenter=true&width=600&lines=Building+fast%2C+lightweight+CLI%2FTUI+%26+server+tools;Rust+%E2%80%A2+C%2B%2B+%E2%80%A2+C%23+%E2%80%A2+Linux+%26+Termux+tinkerer;Cross-platform+automation+%E2%80%A2+Full-time+anime+enjoyer)](https://github.com/HoangHaoHanx)
+
+![Profile Views](https://komarev.com/ghpvc/?username=HoangHaoHanx&style=flat-square&color=8B5CF6&label=Profile+Views)
+![Followers](https://img.shields.io/github/followers/HoangHaoHanx?style=flat-square&logo=github&color=8B5CF6&label=Followers)
+![Stars](https://img.shields.io/github/stars/HoangHaoHanx?affiliations=OWNER%2CCOLLABORATOR&style=flat-square&color=8B5CF6&label=Total+Stars)
+
 I like building fast, reliable tools — especially in Rust — and exploring terminal UIs and Linux tooling in my free time. When I'm not coding, I'm probably watching anime.
 
 ## About me
@@ -10,6 +16,9 @@ I like building fast, reliable tools — especially in Rust — and exploring te
 - Rust is my main language, with C++ and C# right behind it
 - Into terminal UIs, Linux tooling, and small fast programs
 - Big anime fan — always adding to the watchlist
+- Care deeply about low memory footprint, zero bloat, and clean cross-platform scripts
+- Often coding, compiling, and self-hosting straight from Linux or Android (Termux)
+- Enjoy automating tedious setups — from game servers to dev environments and custom UIs
 
 ## Tech stack
 
@@ -56,6 +65,27 @@ But I only learned all these programming languages ​​for fun—mostly just t
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Termux](https://img.shields.io/badge/Termux-000000?style=flat-square&logo=termux&logoColor=white)
+![Cargo](https://img.shields.io/badge/Cargo-000000?style=flat-square&logo=rust&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![pnpm](https://img.shields.io/badge/pnpm-F69220?style=flat-square&logo=pnpm&logoColor=white)
+![Neovim](https://img.shields.io/badge/Neovim-57A143?style=flat-square&logo=neovim&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![tmux](https://img.shields.io/badge/tmux-1BB91F?style=flat-square&logo=tmux&logoColor=white)
+![OpenSSH](https://img.shields.io/badge/OpenSSH-000000?style=flat-square&logo=openssh&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+**Crates, Frameworks & Ecosystems**
+
+![Tokio](https://img.shields.io/badge/Tokio-000000?style=flat-square&logo=rust&logoColor=white)
+![Ratatui](https://img.shields.io/badge/Ratatui-TUI-8B5CF6?style=flat-square&logo=rust&logoColor=white)
+![Serde](https://img.shields.io/badge/Serde-000000?style=flat-square&logo=rust&logoColor=white)
+![Clap](https://img.shields.io/badge/Clap-CLI-000000?style=flat-square&logo=rust&logoColor=white)
+![PaperMC](https://img.shields.io/badge/PaperMC-2B3137?style=flat-square&logo=minecraft&logoColor=white)
+![GeyserMC](https://img.shields.io/badge/GeyserMC-Bedrock-00A8E8?style=flat-square)
 
 **OS**
 
@@ -82,8 +112,23 @@ But I only learned all these programming languages ​​for fun—mostly just t
 <img height="165" alt="Stats" src="https://github-readme-stats.vercel.app/api?username=HoangHaoHanx&show_icons=true&count_private=true&hide_border=true&theme=transparent" />
 <br />
 <img height="165" alt="Streak" src="https://streak-stats.demolab.com?user=HoangHaoHanx&hide_border=true&background=transparent&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=FFFFFF&ring=8B5CF6&fire=8B5CF6&stroke=FFFFFF" />
+<br />
+<img height="165" alt="Contribution Summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HoangHaoHanx&theme=transparent" />
+<br />
+<img height="165" alt="Most Used Languages" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=HoangHaoHanx&layout=compact&hide_border=true&theme=transparent&langs_count=8&title_color=8B5CF6&text_color=FFFFFF" />
+<br />
+<img height="165" alt="Top Languages by Repo" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=HoangHaoHanx&theme=transparent" />
+<img height="165" alt="Top Languages by Commit" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=HoangHaoHanx&theme=transparent" />
 
 </div>
+
+## Things I've built
+
+| Project | Stack & Highlights | Status |
+|---------|--------------------|--------|
+| **[Install_minecraft_server](https://github.com/HoangHaoHanx/Install_minecraft_server)** | Cross-platform Minecraft server installer & built-in Web/CLI manager for Windows, macOS, Linux, Docker & Android (Termux). Multi-JDK (`8`/`17`/`25`), Paper/Purpur/LeafMC/Fabric, Crafty 4 & MCSManager panels, and GeyserMC Bedrock cross-play. | ![Release](https://img.shields.io/github/v/release/HoangHaoHanx/Install_minecraft_server?style=flat-square&color=8B5CF6&include_prereleases) ![Stars](https://img.shields.io/github/stars/HoangHaoHanx/Install_minecraft_server?style=flat-square&color=8B5CF6) |
+| **Termux & Portable Web Tools** *(Private / WIP)* | Self-hosted lightweight web dashboards, Rust/Node bridges, and one-command Termux launchers designed to run smoothly even on mobile hardware. | ![WIP](https://img.shields.io/badge/status-tinkering-8B5CF6?style=flat-square) |
+| **Custom UI Scripts & Extensions** *(Private / WIP)* | Client themes, custom background plugins, and small quality-of-life scripts for apps I use daily. | ![WIP](https://img.shields.io/badge/status-active-8B5CF6?style=flat-square) |
 
 ## Favorite projects
 
@@ -94,6 +139,13 @@ But I only learned all these programming languages ​​for fun—mostly just t
 | [AnimeVietSub_TUI](https://github.com/nyanpathecat/AnimeVietSub_TUI) | Terminal UI for browsing/watching AnimeVietSub — a collaboration with a friend of mine. |
 
 ...and a few more I'm always tinkering with.
+
+## How I like to build
+
+- ⚡ **Fast & low-footprint** — Keep memory and CPU usage lean; if a tool runs smoothly inside Termux on a phone, it'll fly on any desktop or VPS.
+- 🔁 **Cross-platform out of the box** — One-line scripts and portable binaries that work across Linux, Windows, macOS, Docker, and Android.
+- 🖥️ **Terminal-first, Web-optional** — Snappy CLI/TUI workflows for power users, paired with clean zero-dependency Web UIs when a dashboard helps.
+- 🧪 **Curiosity-driven** — Learning new languages and internals by building real tools, breaking things, and figuring out why they broke.
 
 ## Favorite anime
 
@@ -158,12 +210,41 @@ Too many to pick just a few, so here's the list (and it keeps growing):
 
 </div>
 
+<details>
+<summary><b>🎌 A bit more about my anime taste (click to expand)</b></summary>
+<br />
+
+- **Go-to genres:** Rom-Com, Slice of Life, Fantasy / Isekai, Mystery, and high-energy Action
+- **What hooks me:** Sharp banter (*Kusuriya no Hitorigoto*, *Alya-san*), wholesome romance (*Otonari no Tenshi-sama*, *Blue Box*), world-building (*Mushoku Tensei*, *Tensura*), and insane animation (*Jujutsu Kaisen*, *One Punch Man*, *Wistoria*)
+- **Got a recommendation?** Feel free to [open an issue](https://github.com/HoangHaoHanx/HoangHaoHanx/issues/new) and drop a title — my watchlist always has room for one more!
+
+</details>
+
 ## Currently
 
 - 🔧 Building and improving my own projects
 - 🦀 Going deeper into Rust: ownership, async, and performance
 - 🖥️ Exploring terminal UIs and Linux tooling
 - 🎬 Watching way too much anime
+- 📦 Maintaining [Install_minecraft_server](https://github.com/HoangHaoHanx/Install_minecraft_server) (v2.0 — multi-JDK, Docker panels & Bedrock cross-play)
+- 📱 Running portable dev setups & servers across Linux, Windows, and Android (Termux)
+- 🧩 Prototyping small CLI/TUI utilities and custom web interfaces
+
+## Fun facts & daily driver notes
+
+- 💡 Most of those 25+ badges in **Tech stack** happened at 2 AM out of pure curiosity ("let's see how this language compiles Hello World and breaks memory").
+- 🐧 Big fan of **Arch Linux** on desktop and **Termux** on mobile — having a full Linux shell in my pocket never gets old.
+- 🦀 Whenever I start a serious CLI or systems project, my brain immediately goes: *"Can I write this in Rust?"*
+
+## Reach out
+
+<div align="center">
+
+[![GitHub Profile](https://img.shields.io/badge/GitHub-HoangHaoHanx-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HoangHaoHanx)
+[![Say Hi / Drop Anime Recs](https://img.shields.io/badge/Open_an_Issue-Say_Hi_%E2%9C%A8-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HoangHaoHanx/HoangHaoHanx/issues/new)
+[![Repositories](https://img.shields.io/badge/Explore-Repositories-2B3137?style=for-the-badge&logo=git&logoColor=white)](https://github.com/HoangHaoHanx?tab=repositories)
+
+</div>
 
 ---
 
