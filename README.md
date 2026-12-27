@@ -129,6 +129,10 @@ But I only learned all these programming languages ​​for fun—mostly just t
 | **[Install_minecraft_server](https://github.com/HoangHaoHanx/Install_minecraft_server)** | Cross-platform Minecraft server installer & built-in Web/CLI manager for Windows, macOS, Linux, Docker & Android (Termux). Multi-JDK (`8`/`17`/`25`), Paper/Purpur/LeafMC/Fabric, Crafty 4 & MCSManager panels, and GeyserMC Bedrock cross-play. | ![Release](https://img.shields.io/github/v/release/HoangHaoHanx/Install_minecraft_server?style=flat-square&color=8B5CF6&include_prereleases) ![Stars](https://img.shields.io/github/stars/HoangHaoHanx/Install_minecraft_server?style=flat-square&color=8B5CF6) |
 | **Termux & Portable Web Tools** *(Private / WIP)* | Self-hosted lightweight web dashboards, Rust/Node bridges, and one-command Termux launchers designed to run smoothly even on mobile hardware. | ![WIP](https://img.shields.io/badge/status-tinkering-8B5CF6?style=flat-square) |
 | **Custom UI Scripts & Extensions** *(Private / WIP)* | Client themes, custom background plugins, and small quality-of-life scripts for apps I use daily. | ![WIP](https://img.shields.io/badge/status-active-8B5CF6?style=flat-square) |
+| **[minecraft-smp-guide-vn](https://github.com/HoangHaoHanx/minecraft-smp-guide-vn)** | Modern 50-plugin Minecraft SMP server guide & clean open-source starter blueprint (`Paper 1.21.6+` / `26.3`). Mobile & Desktop Native Dialog UI routing, dual-format Resource Packs, Cloudflare HTTP 429-safe ForcePack, and 20 TPS tuning. | ![Last Commit](https://img.shields.io/github/last-commit/HoangHaoHanx/minecraft-smp-guide-vn?style=flat-square&color=8B5CF6) ![Stars](https://img.shields.io/github/stars/HoangHaoHanx/minecraft-smp-guide-vn?style=flat-square&color=8B5CF6) |
+| **[sunbird-wallpaper](https://github.com/HoangHaoHanx/sunbird-wallpaper)** | Sunbird (Discord Android / Phoenix mod) background wallpaper plugin (`.js` v3.1), Neon Frosted Glass themes (`.theme.css` v6.0), and live [Web Wallpaper Studio](https://hoanghaohanx.github.io/sunbird-wallpaper/). | [![Studio](https://img.shields.io/badge/Live-Studio-8B5CF6?style=flat-square)](https://hoanghaohanx.github.io/sunbird-wallpaper/) ![Last Commit](https://img.shields.io/github/last-commit/HoangHaoHanx/sunbird-wallpaper?style=flat-square&color=8B5CF6) |
+| **[HoangHaoHanx.github.io](https://github.com/HoangHaoHanx/HoangHaoHanx.github.io)** | Zero-dependency bilingual (`EN / VI`) developer portfolio & interactive Arch-style Web CLI with live GitHub API sync, virtual filesystem, and switchable themes. | [![Live](https://img.shields.io/badge/Live-Web_CLI-8B5CF6?style=flat-square)](https://hoanghaohanx.github.io) ![Last Commit](https://img.shields.io/github/last-commit/HoangHaoHanx/HoangHaoHanx.github.io?style=flat-square&color=8B5CF6) |
+| **NghienSMP Server Suite** *(Private / WIP)* | Custom PaperMC plugins & procedural Resource Pack tooling: `NghienSMPDialogs` (Paper `26.3` Native Dialog UI with Mobile/Desktop routing), `NghienRadio` (looping Lofi BGM plugin), plus Java/Python 3D weapon & UI Resource Pack builders. | ![WIP](https://img.shields.io/badge/status-active-8B5CF6?style=flat-square) |
 
 ## Favorite projects
 
@@ -229,6 +233,10 @@ Too many to pick just a few, so here's the list (and it keeps growing):
 - 📦 Maintaining [Install_minecraft_server](https://github.com/HoangHaoHanx/Install_minecraft_server) (v2.0 — multi-JDK, Docker panels & Bedrock cross-play)
 - 📱 Running portable dev setups & servers across Linux, Windows, and Android (Termux)
 - 🧩 Prototyping small CLI/TUI utilities and custom web interfaces
+- 🧭 Expanding [minecraft-smp-guide-vn](https://github.com/HoangHaoHanx/minecraft-smp-guide-vn) — 50-plugin SMP engineering handbook & starter blueprint
+- 🎨 Refining [sunbird-wallpaper](https://github.com/HoangHaoHanx/sunbird-wallpaper) — Sunbird mobile wallpaper plugins, Neon Glass themes & Web Studio
+- 🌐 Updating [HoangHaoHanx.github.io](https://github.com/HoangHaoHanx/HoangHaoHanx.github.io) — bilingual portfolio & interactive Web CLI
+- ⚔️ Building custom PaperMC plugins (`NghienSMPDialogs`, `NghienRadio`) & procedural dual-format Resource Packs *(Private / WIP)*
 
 ## Fun facts & daily driver notes
 
